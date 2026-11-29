@@ -1,1 +1,2732 @@
-{}
+{
+ "pajhwok-afghan-news-en": {
+  "name": "Pajhwok Afghan News (EN)",
+  "feedUrl": "https://pajhwok.com/feed/",
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:17:53.611Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 410"
+ },
+ "afghan-online-press": {
+  "name": "Afghan Online Press",
+  "feedUrl": "https://www.aopnews.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:17:53.679Z",
+  "lastSuccess": "2026-11-29T16:17:53.679Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "ariana-news": {
+  "name": "Ariana News",
+  "feedUrl": "https://www.ariananews.af/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:17:54.311Z",
+  "lastSuccess": "2026-11-29T16:17:54.311Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "larawbar": {
+  "name": "Larawbar",
+  "feedUrl": "https://larawbar.net/feed",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:17:55.761Z",
+  "lastSuccess": "2026-11-29T16:17:55.761Z",
+  "consecutiveFailures": 0,
+  "items": 5,
+  "error": ""
+ },
+ "khaama-press": {
+  "name": "Khaama Press",
+  "feedUrl": "https://www.khaama.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:17:56.352Z",
+  "lastSuccess": "2026-11-29T16:17:56.352Z",
+  "consecutiveFailures": 0,
+  "items": 100,
+  "error": ""
+ },
+ "tolonews": {
+  "name": "TOLOnews",
+  "feedUrl": null,
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:17:56.709Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "afghanistan-analysts-network": {
+  "name": "Afghanistan Analysts Network",
+  "feedUrl": "https://www.afghanistan-analysts.org/rss",
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:17:57.625Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "afghanistan-news-net": {
+  "name": "Afghanistan News.Net",
+  "feedUrl": "http://feeds.afghanistannews.net/rss/6e1d5c8e1f98f17c",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:17:58.054Z",
+  "lastSuccess": "2026-11-29T16:17:58.054Z",
+  "consecutiveFailures": 0,
+  "items": 49,
+  "error": ""
+ },
+ "afghanistan-sun": {
+  "name": "Afghanistan Sun",
+  "feedUrl": "http://feeds.afghanistansun.com/rss/6e1d5c8e1f98f17c",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:17:58.447Z",
+  "lastSuccess": "2026-11-29T16:17:58.447Z",
+  "consecutiveFailures": 0,
+  "items": 47,
+  "error": ""
+ },
+ "afghan-islamic-press": {
+  "name": "Afghan Islamic Press",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:17:58.857Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "the-daily-afghanistan": {
+  "name": "The Daily Afghanistan",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:17:59.490Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 415"
+ },
+ "amu-tv": {
+  "name": "Amu TV",
+  "feedUrl": "https://amu.tv/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:17:59.555Z",
+  "lastSuccess": "2026-11-29T16:17:59.555Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "daily-outlook-afghanistan": {
+  "name": "Daily Outlook Afghanistan",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:00.103Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 415"
+ },
+ "salam-watandar": {
+  "name": "Salam Watandar",
+  "feedUrl": "https://swn.af/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:00.632Z",
+  "lastSuccess": "2026-11-29T16:18:00.632Z",
+  "consecutiveFailures": 0,
+  "items": 16,
+  "error": ""
+ },
+ "8am-media": {
+  "name": "8am Media",
+  "feedUrl": "https://8am.media/feed/",
+  "status": "empty",
+  "lastChecked": "2026-11-29T16:18:00.990Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "0 items"
+ },
+ "afghanistan-international": {
+  "name": "Afghanistan International",
+  "feedUrl": "https://www.afintl.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:01.395Z",
+  "lastSuccess": "2026-11-29T16:18:01.395Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "pajhwok-pashto": {
+  "name": "Pajhwok Pashto",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:01.527Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 410"
+ },
+ "kabul-now": {
+  "name": "Kabul Now",
+  "feedUrl": "https://kabulnow.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:01.696Z",
+  "lastSuccess": "2026-11-29T16:18:01.696Z",
+  "consecutiveFailures": 0,
+  "items": 12,
+  "error": ""
+ },
+ "pajhwok-dari": {
+  "name": "Pajhwok Dari",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:03.416Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 410"
+ },
+ "zan-times": {
+  "name": "Zan Times",
+  "feedUrl": "https://zantimes.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:04.161Z",
+  "lastSuccess": "2026-11-29T16:18:04.161Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "rukhshana-media": {
+  "name": "Rukhshana Media",
+  "feedUrl": "https://rukhshana.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:04.752Z",
+  "lastSuccess": "2026-11-29T16:18:04.752Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "shamshad-news": {
+  "name": "Shamshad News",
+  "feedUrl": "https://shamshadnews.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:05.494Z",
+  "lastSuccess": "2026-11-29T16:18:05.494Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "etilaatroz": {
+  "name": "Etilaatroz",
+  "feedUrl": "https://www.etilaatroz.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:05.989Z",
+  "lastSuccess": "2026-11-29T16:18:05.989Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "afgha-com": {
+  "name": "Afgha.com",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:06.187Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "ECONNREFUSED"
+ },
+ "hasht-e-subh-english": {
+  "name": "Hasht-e Subh English",
+  "feedUrl": "https://8am.media/eng/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:06.874Z",
+  "lastSuccess": "2026-11-29T16:18:06.874Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "kabul-press": {
+  "name": "Kabul Press",
+  "feedUrl": "https://kabulpress.org/spip.php?page=backend",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:07.187Z",
+  "lastSuccess": "2026-11-29T16:18:07.187Z",
+  "consecutiveFailures": 0,
+  "items": 15,
+  "error": ""
+ },
+ "mashaal-radio-rfe-rl-pashto": {
+  "name": "Mashaal Radio (RFE/RL Pashto)",
+  "feedUrl": "https://www.mashaalradio.com/api/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:07.904Z",
+  "lastSuccess": "2026-11-29T16:18:07.904Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "mili-rta-state-broadcaster": {
+  "name": "Mili / RTA state broadcaster",
+  "feedUrl": null,
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:18:07.944Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "rfe-rl-afghanistan": {
+  "name": "RFE/RL Afghanistan",
+  "feedUrl": "https://www.rferl.org/api/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:08.231Z",
+  "lastSuccess": "2026-11-29T16:18:08.231Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "the-guardian-afghanistan": {
+  "name": "The Guardian Afghanistan",
+  "feedUrl": "https://www.theguardian.com/world/afghanistan/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:08.316Z",
+  "lastSuccess": "2026-11-29T16:18:08.316Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "bbc-pashto": {
+  "name": "BBC Pashto",
+  "feedUrl": "https://feeds.bbci.co.uk/pashto/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:08.471Z",
+  "lastSuccess": "2026-11-29T16:18:08.471Z",
+  "consecutiveFailures": 0,
+  "items": 14,
+  "error": ""
+ },
+ "afghanistan-times": {
+  "name": "Afghanistan Times",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:09.148Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "ENOTFOUND"
+ },
+ "bbc-persian": {
+  "name": "BBC Persian",
+  "feedUrl": "https://feeds.bbci.co.uk/persian/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:09.258Z",
+  "lastSuccess": "2026-11-29T16:18:09.258Z",
+  "consecutiveFailures": 0,
+  "items": 29,
+  "error": ""
+ },
+ "rfe-rl-azadi-briefing": {
+  "name": "RFE/RL Azadi Briefing",
+  "feedUrl": "https://www.rferl.org/api/zqvtmyl-vomx-tpeiqgmv",
+  "status": "empty",
+  "lastChecked": "2026-11-29T16:18:09.270Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "0 items"
+ },
+ "radio-azadi-rfe-rl": {
+  "name": "Radio Azadi (RFE/RL)",
+  "feedUrl": "https://www.azadiradio.com/api/",
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:10.422Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "radio-farda-rfe-rl-persian": {
+  "name": "Radio Farda (RFE/RL Persian)",
+  "feedUrl": "https://www.radiofarda.com/api/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:11.447Z",
+  "lastSuccess": "2026-11-29T16:18:11.447Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "independent-persian": {
+  "name": "Independent Persian",
+  "feedUrl": "https://www.independentpersian.com/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:12.898Z",
+  "lastSuccess": "2026-11-29T16:18:12.898Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "bakhtar-news-agency-state": {
+  "name": "Bakhtar News Agency (state)",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:13.646Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "un-news-asia-pacific": {
+  "name": "UN News Asia-Pacific",
+  "feedUrl": "https://news.un.org/feed/subscribe/en/news/region/asia-pacific/feed/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:13.841Z",
+  "lastSuccess": "2026-11-29T16:18:13.841Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "dw-pashto": {
+  "name": "DW Pashto",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:14.642Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "euronews-persian": {
+  "name": "Euronews Persian",
+  "feedUrl": "https://parsi.euronews.com/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:15.000Z",
+  "lastSuccess": "2026-11-29T16:18:15.000Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "the-diplomat": {
+  "name": "The Diplomat",
+  "feedUrl": "https://thediplomat.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:15.084Z",
+  "lastSuccess": "2026-11-29T16:18:15.084Z",
+  "consecutiveFailures": 0,
+  "items": 96,
+  "error": ""
+ },
+ "dw-dari": {
+  "name": "DW Dari",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:15.512Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "sbs-pashto": {
+  "name": "SBS Pashto",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:15.773Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 410"
+ },
+ "bbc-urdu": {
+  "name": "BBC Urdu",
+  "feedUrl": "https://feeds.bbci.co.uk/urdu/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:16.060Z",
+  "lastSuccess": "2026-11-29T16:18:16.060Z",
+  "consecutiveFailures": 0,
+  "items": 22,
+  "error": ""
+ },
+ "dawn": {
+  "name": "Dawn",
+  "feedUrl": "https://www.dawn.com/feeds/home",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:16.099Z",
+  "lastSuccess": "2026-11-29T16:18:16.099Z",
+  "consecutiveFailures": 0,
+  "items": 29,
+  "error": ""
+ },
+ "reliefweb-afghanistan": {
+  "name": "ReliefWeb Afghanistan",
+  "feedUrl": "https://reliefweb.int/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:17.003Z",
+  "lastSuccess": "2026-11-29T16:18:17.003Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "dawn-world": {
+  "name": "Dawn World",
+  "feedUrl": "https://www.dawn.com/feeds/world",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:17.090Z",
+  "lastSuccess": "2026-11-29T16:18:17.090Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "eurasianet": {
+  "name": "Eurasianet",
+  "feedUrl": "https://eurasianet.org/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:17.124Z",
+  "lastSuccess": "2026-11-29T16:18:17.124Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "the-express-tribune": {
+  "name": "The Express Tribune",
+  "feedUrl": "https://tribune.com.pk/feed/home",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:17.133Z",
+  "lastSuccess": "2026-11-29T16:18:17.133Z",
+  "consecutiveFailures": 0,
+  "items": 73,
+  "error": ""
+ },
+ "aaj-news-english": {
+  "name": "Aaj News English",
+  "feedUrl": "https://english.aaj.tv/feeds/news/30267491",
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:17.284Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "sbs-dari": {
+  "name": "SBS Dari",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:17.500Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 410"
+ },
+ "unama": {
+  "name": "UNAMA",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:17.657Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "times-of-india-top-stories": {
+  "name": "Times of India Top Stories",
+  "feedUrl": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:17.715Z",
+  "lastSuccess": "2026-11-29T16:18:17.715Z",
+  "consecutiveFailures": 0,
+  "items": 44,
+  "error": ""
+ },
+ "hindustan-times-world": {
+  "name": "Hindustan Times World",
+  "feedUrl": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:17.784Z",
+  "lastSuccess": "2026-11-29T16:18:17.784Z",
+  "consecutiveFailures": 0,
+  "items": 100,
+  "error": ""
+ },
+ "ndtv-top-stories": {
+  "name": "NDTV Top Stories",
+  "feedUrl": "https://feeds.feedburner.com/ndtvnews-top-stories",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:17.905Z",
+  "lastSuccess": "2026-11-29T16:18:17.905Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "the-hindu-international": {
+  "name": "The Hindu International",
+  "feedUrl": "https://www.thehindu.com/news/international/feeder/default.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:17.967Z",
+  "lastSuccess": "2026-11-29T16:18:17.967Z",
+  "consecutiveFailures": 0,
+  "items": 60,
+  "error": ""
+ },
+ "al-jazeera-english": {
+  "name": "Al Jazeera English",
+  "feedUrl": "https://www.aljazeera.com/xml/rss/all.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:18.108Z",
+  "lastSuccess": "2026-11-29T16:18:18.108Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "ary-news": {
+  "name": "ARY News",
+  "feedUrl": "https://arynews.tv/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:18.535Z",
+  "lastSuccess": "2026-11-29T16:18:18.535Z",
+  "consecutiveFailures": 0,
+  "items": 89,
+  "error": ""
+ },
+ "radio-free-asia": {
+  "name": "Radio Free Asia",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:18.766Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "middle-east-eye": {
+  "name": "Middle East Eye",
+  "feedUrl": "https://www.middleeasteye.net/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:18.844Z",
+  "lastSuccess": "2026-11-29T16:18:18.844Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "arab-news": {
+  "name": "Arab News",
+  "feedUrl": "https://www.arabnews.com/rss.xml",
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:18.921Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "trt-world": {
+  "name": "TRT World",
+  "feedUrl": "https://www.trtworld.com/feed/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:19.546Z",
+  "lastSuccess": "2026-11-29T16:18:19.546Z",
+  "consecutiveFailures": 0,
+  "items": 100,
+  "error": ""
+ },
+ "the-news-international": {
+  "name": "The News International",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:20.128Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "geo-news": {
+  "name": "Geo News",
+  "feedUrl": null,
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:18:20.159Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "the-straits-times-world": {
+  "name": "The Straits Times World",
+  "feedUrl": "https://www.straitstimes.com/news/world/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:20.357Z",
+  "lastSuccess": "2026-11-29T16:18:20.357Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "abc-news-australia": {
+  "name": "ABC News Australia",
+  "feedUrl": "https://www.abc.net.au/news/feed/51120/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:20.419Z",
+  "lastSuccess": "2026-11-29T16:18:20.420Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "samaa-tv": {
+  "name": "Samaa TV",
+  "feedUrl": null,
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:20.506Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "the-japan-times": {
+  "name": "The Japan Times",
+  "feedUrl": "https://www.japantimes.co.jp/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:20.528Z",
+  "lastSuccess": "2026-11-29T16:18:20.528Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "france-24-english": {
+  "name": "France 24 English",
+  "feedUrl": "https://www.france24.com/en/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:20.586Z",
+  "lastSuccess": "2026-11-29T16:18:20.586Z",
+  "consecutiveFailures": 0,
+  "items": 24,
+  "error": ""
+ },
+ "france-24-asia-pacific": {
+  "name": "France 24 Asia-Pacific",
+  "feedUrl": "https://www.france24.com/en/asia-pacific/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:21.525Z",
+  "lastSuccess": "2026-11-29T16:18:21.525Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "dw-english-all": {
+  "name": "DW English All",
+  "feedUrl": "https://rss.dw.com/rdf/rss-en-all",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:21.659Z",
+  "lastSuccess": "2026-11-29T16:18:21.659Z",
+  "consecutiveFailures": 0,
+  "items": 144,
+  "error": ""
+ },
+ "france-24-middle-east": {
+  "name": "France 24 Middle East",
+  "feedUrl": "https://www.france24.com/en/middle-east/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:22.527Z",
+  "lastSuccess": "2026-11-29T16:18:22.527Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "dw-world": {
+  "name": "DW World",
+  "feedUrl": "https://rss.dw.com/rdf/rss-en-world",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:22.555Z",
+  "lastSuccess": "2026-11-29T16:18:22.555Z",
+  "consecutiveFailures": 0,
+  "items": 12,
+  "error": ""
+ },
+ "euronews": {
+  "name": "Euronews",
+  "feedUrl": "https://www.euronews.com/rss?format=mrss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:22.562Z",
+  "lastSuccess": "2026-11-29T16:18:22.562Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "bbc-news-top-stories": {
+  "name": "BBC News Top Stories",
+  "feedUrl": "https://feeds.bbci.co.uk/news/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:22.634Z",
+  "lastSuccess": "2026-11-29T16:18:22.634Z",
+  "consecutiveFailures": 0,
+  "items": 23,
+  "error": ""
+ },
+ "cgtn": {
+  "name": "CGTN",
+  "feedUrl": null,
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:22.659Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "xinhua-english": {
+  "name": "Xinhua English",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:23.450Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "bbc-world": {
+  "name": "BBC World",
+  "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:23.578Z",
+  "lastSuccess": "2026-11-29T16:18:23.578Z",
+  "consecutiveFailures": 0,
+  "items": 24,
+  "error": ""
+ },
+ "bbc-asia": {
+  "name": "BBC Asia",
+  "feedUrl": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:24.669Z",
+  "lastSuccess": "2026-11-29T16:18:24.669Z",
+  "consecutiveFailures": 0,
+  "items": 17,
+  "error": ""
+ },
+ "bbc-middle-east": {
+  "name": "BBC Middle East",
+  "feedUrl": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:25.582Z",
+  "lastSuccess": "2026-11-29T16:18:25.582Z",
+  "consecutiveFailures": 0,
+  "items": 27,
+  "error": ""
+ },
+ "the-guardian-world": {
+  "name": "The Guardian World",
+  "feedUrl": "https://www.theguardian.com/world/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:25.604Z",
+  "lastSuccess": "2026-11-29T16:18:25.604Z",
+  "consecutiveFailures": 0,
+  "items": 45,
+  "error": ""
+ },
+ "the-guardian-asia-pacific": {
+  "name": "The Guardian Asia Pacific",
+  "feedUrl": "https://www.theguardian.com/world/asia-pacific/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:26.591Z",
+  "lastSuccess": "2026-11-29T16:18:26.591Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "bbc-europe": {
+  "name": "BBC Europe",
+  "feedUrl": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:26.684Z",
+  "lastSuccess": "2026-11-29T16:18:26.684Z",
+  "consecutiveFailures": 0,
+  "items": 24,
+  "error": ""
+ },
+ "sky-news-home": {
+  "name": "Sky News Home",
+  "feedUrl": "https://feeds.skynews.com/feeds/rss/home.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:26.698Z",
+  "lastSuccess": "2026-11-29T16:18:26.698Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "npr-news": {
+  "name": "NPR News",
+  "feedUrl": "https://feeds.npr.org/1001/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:26.984Z",
+  "lastSuccess": "2026-11-29T16:18:26.984Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "sky-news-world": {
+  "name": "Sky News World",
+  "feedUrl": "https://feeds.skynews.com/feeds/rss/world.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:27.599Z",
+  "lastSuccess": "2026-11-29T16:18:27.599Z",
+  "consecutiveFailures": 0,
+  "items": 7,
+  "error": ""
+ },
+ "bbc-africa": {
+  "name": "BBC Africa",
+  "feedUrl": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:27.691Z",
+  "lastSuccess": "2026-11-29T16:18:27.691Z",
+  "consecutiveFailures": 0,
+  "items": 33,
+  "error": ""
+ },
+ "abc-news-top-stories": {
+  "name": "ABC News Top Stories",
+  "feedUrl": "https://abcnews.go.com/abcnews/topstories",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:27.693Z",
+  "lastSuccess": "2026-11-29T16:18:27.693Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "npr-world": {
+  "name": "NPR World",
+  "feedUrl": "https://feeds.npr.org/1004/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:27.725Z",
+  "lastSuccess": "2026-11-29T16:18:27.725Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "cbs-news-latest": {
+  "name": "CBS News Latest",
+  "feedUrl": "https://www.cbsnews.com/latest/rss/main",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:27.758Z",
+  "lastSuccess": "2026-11-29T16:18:27.758Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "nbc-news-top-stories": {
+  "name": "NBC News Top Stories",
+  "feedUrl": "https://feeds.nbcnews.com/nbcnews/public/news",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:28.024Z",
+  "lastSuccess": "2026-11-29T16:18:28.024Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "abc-news-international": {
+  "name": "ABC News International",
+  "feedUrl": "https://abcnews.go.com/abcnews/internationalheadlines",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:28.624Z",
+  "lastSuccess": "2026-11-29T16:18:28.624Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "bbc-us-canada": {
+  "name": "BBC US & Canada",
+  "feedUrl": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:28.707Z",
+  "lastSuccess": "2026-11-29T16:18:28.707Z",
+  "consecutiveFailures": 0,
+  "items": 27,
+  "error": ""
+ },
+ "cbs-news-world": {
+  "name": "CBS News World",
+  "feedUrl": "https://www.cbsnews.com/latest/rss/world",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:28.717Z",
+  "lastSuccess": "2026-11-29T16:18:28.717Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "nbc-news-world": {
+  "name": "NBC News World",
+  "feedUrl": "https://feeds.nbcnews.com/nbcnews/public/world",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:28.771Z",
+  "lastSuccess": "2026-11-29T16:18:28.771Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "cnn-top-stories": {
+  "name": "CNN Top Stories",
+  "feedUrl": "http://rss.cnn.com/rss/edition.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:28.821Z",
+  "lastSuccess": "2026-11-29T16:18:28.821Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "un-news-global": {
+  "name": "UN News Global",
+  "feedUrl": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:28.848Z",
+  "lastSuccess": "2026-11-29T16:18:28.848Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "foreign-policy": {
+  "name": "Foreign Policy",
+  "feedUrl": "https://foreignpolicy.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:28.893Z",
+  "lastSuccess": "2026-11-29T16:18:28.893Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "cnn-world": {
+  "name": "CNN World",
+  "feedUrl": "http://rss.cnn.com/rss/edition_world.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:29.749Z",
+  "lastSuccess": "2026-11-29T16:18:29.749Z",
+  "consecutiveFailures": 0,
+  "items": 29,
+  "error": ""
+ },
+ "voa-news": {
+  "name": "VOA News",
+  "feedUrl": "https://www.voanews.com/api/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:29.785Z",
+  "lastSuccess": "2026-11-29T16:18:29.785Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "council-on-foreign-relations": {
+  "name": "Council on Foreign Relations",
+  "feedUrl": "https://www.cfr.org/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:30.055Z",
+  "lastSuccess": "2026-11-29T16:18:30.055Z",
+  "consecutiveFailures": 0,
+  "items": 24,
+  "error": ""
+ },
+ "cnn-asia": {
+  "name": "CNN Asia",
+  "feedUrl": "http://rss.cnn.com/rss/edition_asia.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:30.729Z",
+  "lastSuccess": "2026-11-29T16:18:30.729Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "al-monitor": {
+  "name": "Al-Monitor",
+  "feedUrl": "https://www.al-monitor.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:30.890Z",
+  "lastSuccess": "2026-11-29T16:18:30.890Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "the-independent": {
+  "name": "The Independent",
+  "feedUrl": "https://www.independent.co.uk/us/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:31.967Z",
+  "lastSuccess": "2026-11-29T16:18:31.967Z",
+  "consecutiveFailures": 0,
+  "items": 2,
+  "error": ""
+ },
+ "international-crisis-group": {
+  "name": "International Crisis Group",
+  "feedUrl": "https://www.crisisgroup.org/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.100Z",
+  "lastSuccess": "2026-11-29T16:18:32.100Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "the-guardian-politics": {
+  "name": "The Guardian Politics",
+  "feedUrl": "https://www.theguardian.com/politics/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.115Z",
+  "lastSuccess": "2026-11-29T16:18:32.115Z",
+  "consecutiveFailures": 0,
+  "items": 21,
+  "error": ""
+ },
+ "bbc-politics": {
+  "name": "BBC Politics",
+  "feedUrl": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.130Z",
+  "lastSuccess": "2026-11-29T16:18:32.130Z",
+  "consecutiveFailures": 0,
+  "items": 62,
+  "error": ""
+ },
+ "npr-politics": {
+  "name": "NPR Politics",
+  "feedUrl": "https://feeds.npr.org/1014/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.163Z",
+  "lastSuccess": "2026-11-29T16:18:32.163Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "sky-news-politics": {
+  "name": "Sky News Politics",
+  "feedUrl": "https://feeds.skynews.com/feeds/rss/politics.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.171Z",
+  "lastSuccess": "2026-11-29T16:18:32.171Z",
+  "consecutiveFailures": 0,
+  "items": 3,
+  "error": ""
+ },
+ "cbs-news-politics": {
+  "name": "CBS News Politics",
+  "feedUrl": "https://www.cbsnews.com/latest/rss/politics",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.179Z",
+  "lastSuccess": "2026-11-29T16:18:32.179Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "abc-news-politics": {
+  "name": "ABC News Politics",
+  "feedUrl": "https://abcnews.go.com/abcnews/politicsheadlines",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.188Z",
+  "lastSuccess": "2026-11-29T16:18:32.188Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "nbc-news-politics": {
+  "name": "NBC News Politics",
+  "feedUrl": "https://feeds.nbcnews.com/nbcnews/public/politics",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.190Z",
+  "lastSuccess": "2026-11-29T16:18:32.190Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "un-news-peace-security": {
+  "name": "UN News Peace & Security",
+  "feedUrl": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.195Z",
+  "lastSuccess": "2026-11-29T16:18:32.195Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "politico": {
+  "name": "Politico",
+  "feedUrl": "https://www.politico.com/rss/politicopicks.xml",
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:32.305Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "bbc-business": {
+  "name": "BBC Business",
+  "feedUrl": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:32.996Z",
+  "lastSuccess": "2026-11-29T16:18:32.996Z",
+  "consecutiveFailures": 0,
+  "items": 54,
+  "error": ""
+ },
+ "the-guardian-business": {
+  "name": "The Guardian Business",
+  "feedUrl": "https://www.theguardian.com/business/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:33.123Z",
+  "lastSuccess": "2026-11-29T16:18:33.123Z",
+  "consecutiveFailures": 0,
+  "items": 19,
+  "error": ""
+ },
+ "sky-news-business": {
+  "name": "Sky News Business",
+  "feedUrl": "https://feeds.skynews.com/feeds/rss/business.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:33.125Z",
+  "lastSuccess": "2026-11-29T16:18:33.125Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "npr-business": {
+  "name": "NPR Business",
+  "feedUrl": "https://feeds.npr.org/1006/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:33.150Z",
+  "lastSuccess": "2026-11-29T16:18:33.150Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "cnbc-top-news": {
+  "name": "CNBC Top News",
+  "feedUrl": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:33.192Z",
+  "lastSuccess": "2026-11-29T16:18:33.192Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "tass-english": {
+  "name": "TASS English",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:33.251Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "marketwatch-top-stories": {
+  "name": "MarketWatch Top Stories",
+  "feedUrl": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:33.332Z",
+  "lastSuccess": "2026-11-29T16:18:33.332Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "yahoo-finance": {
+  "name": "Yahoo Finance",
+  "feedUrl": "https://finance.yahoo.com/news/rssindex",
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:33.399Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "the-economist-finance": {
+  "name": "The Economist Finance",
+  "feedUrl": "https://www.economist.com/finance-and-economics/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:33.472Z",
+  "lastSuccess": "2026-11-29T16:18:33.472Z",
+  "consecutiveFailures": 0,
+  "items": 300,
+  "error": ""
+ },
+ "dw-business": {
+  "name": "DW Business",
+  "feedUrl": "https://rss.dw.com/rdf/rss-en-bus",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:33.499Z",
+  "lastSuccess": "2026-11-29T16:18:33.499Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "cnbc-business": {
+  "name": "CNBC Business",
+  "feedUrl": "https://www.cnbc.com/id/10001147/device/rss/rss.html",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:34.147Z",
+  "lastSuccess": "2026-11-29T16:18:34.147Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "cnbc-finance": {
+  "name": "CNBC Finance",
+  "feedUrl": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:35.140Z",
+  "lastSuccess": "2026-11-29T16:18:35.140Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "kitco-gold": {
+  "name": "Kitco (gold)",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:37.170Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "anadolu-agency": {
+  "name": "Anadolu Agency",
+  "feedUrl": "https://www.aa.com.tr/en/rss/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:37.672Z",
+  "lastSuccess": "2026-11-29T16:18:37.672Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "investing-com": {
+  "name": "Investing.com",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:39.383Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "cbs-news-money": {
+  "name": "CBS News Money",
+  "feedUrl": "https://www.cbsnews.com/latest/rss/moneywatch",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.402Z",
+  "lastSuccess": "2026-11-29T16:18:39.402Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "economic-times": {
+  "name": "Economic Times",
+  "feedUrl": "https://economictimes.indiatimes.com/rssfeedstopstories.cms",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.433Z",
+  "lastSuccess": "2026-11-29T16:18:39.433Z",
+  "consecutiveFailures": 0,
+  "items": 52,
+  "error": ""
+ },
+ "fortune": {
+  "name": "Fortune",
+  "feedUrl": "https://fortune.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.546Z",
+  "lastSuccess": "2026-11-29T16:18:39.546Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "bbc-technology": {
+  "name": "BBC Technology",
+  "feedUrl": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.781Z",
+  "lastSuccess": "2026-11-29T16:18:39.781Z",
+  "consecutiveFailures": 0,
+  "items": 21,
+  "error": ""
+ },
+ "the-guardian-technology": {
+  "name": "The Guardian Technology",
+  "feedUrl": "https://www.theguardian.com/technology/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.809Z",
+  "lastSuccess": "2026-11-29T16:18:39.809Z",
+  "consecutiveFailures": 0,
+  "items": 36,
+  "error": ""
+ },
+ "sky-news-technology": {
+  "name": "Sky News Technology",
+  "feedUrl": "https://feeds.skynews.com/feeds/rss/technology.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.828Z",
+  "lastSuccess": "2026-11-29T16:18:39.828Z",
+  "consecutiveFailures": 0,
+  "items": 6,
+  "error": ""
+ },
+ "npr-technology": {
+  "name": "NPR Technology",
+  "feedUrl": "https://feeds.npr.org/1019/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.850Z",
+  "lastSuccess": "2026-11-29T16:18:39.850Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "cnbc-technology": {
+  "name": "CNBC Technology",
+  "feedUrl": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.885Z",
+  "lastSuccess": "2026-11-29T16:18:39.885Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "the-verge": {
+  "name": "The Verge",
+  "feedUrl": "https://www.theverge.com/rss/index.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.909Z",
+  "lastSuccess": "2026-11-29T16:18:39.910Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "techcrunch": {
+  "name": "TechCrunch",
+  "feedUrl": "https://techcrunch.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:39.942Z",
+  "lastSuccess": "2026-11-29T16:18:39.942Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "ars-technica": {
+  "name": "Ars Technica",
+  "feedUrl": "https://feeds.arstechnica.com/arstechnica/index",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.062Z",
+  "lastSuccess": "2026-11-29T16:18:40.062Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "wired": {
+  "name": "WIRED",
+  "feedUrl": "https://www.wired.com/feed/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.102Z",
+  "lastSuccess": "2026-11-29T16:18:40.102Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "engadget": {
+  "name": "Engadget",
+  "feedUrl": "https://www.engadget.com/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.159Z",
+  "lastSuccess": "2026-11-29T16:18:40.159Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "world-bank-news": {
+  "name": "World Bank News",
+  "feedUrl": null,
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:18:40.206Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "gizmodo": {
+  "name": "Gizmodo",
+  "feedUrl": "https://gizmodo.com/rss",
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:40.222Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "techradar": {
+  "name": "TechRadar",
+  "feedUrl": "https://www.techradar.com/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.361Z",
+  "lastSuccess": "2026-11-29T16:18:40.361Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "mashable": {
+  "name": "Mashable",
+  "feedUrl": "https://mashable.com/feeds/rss/all",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.524Z",
+  "lastSuccess": "2026-11-29T16:18:40.524Z",
+  "consecutiveFailures": 0,
+  "items": 48,
+  "error": ""
+ },
+ "venturebeat": {
+  "name": "VentureBeat",
+  "feedUrl": "https://venturebeat.com/feed/",
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:40.534Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 429"
+ },
+ "mit-technology-review": {
+  "name": "MIT Technology Review",
+  "feedUrl": "https://www.technologyreview.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.550Z",
+  "lastSuccess": "2026-11-29T16:18:40.550Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "android-authority": {
+  "name": "Android Authority",
+  "feedUrl": "https://www.androidauthority.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.618Z",
+  "lastSuccess": "2026-11-29T16:18:40.618Z",
+  "consecutiveFailures": 0,
+  "items": 80,
+  "error": ""
+ },
+ "android-police": {
+  "name": "Android Police",
+  "feedUrl": "https://www.androidpolice.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.712Z",
+  "lastSuccess": "2026-11-29T16:18:40.712Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "imf-news": {
+  "name": "IMF News",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:40.713Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "9to5google": {
+  "name": "9to5Google",
+  "feedUrl": "https://9to5google.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.738Z",
+  "lastSuccess": "2026-11-29T16:18:40.738Z",
+  "consecutiveFailures": 0,
+  "items": 100,
+  "error": ""
+ },
+ "hacker-news-front-page": {
+  "name": "Hacker News (front page)",
+  "feedUrl": "https://news.ycombinator.com/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.794Z",
+  "lastSuccess": "2026-11-29T16:18:40.794Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "bleepingcomputer": {
+  "name": "BleepingComputer",
+  "feedUrl": "https://www.bleepingcomputer.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.810Z",
+  "lastSuccess": "2026-11-29T16:18:40.810Z",
+  "consecutiveFailures": 0,
+  "items": 15,
+  "error": ""
+ },
+ "krebs-on-security": {
+  "name": "Krebs on Security",
+  "feedUrl": "https://krebsonsecurity.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.884Z",
+  "lastSuccess": "2026-11-29T16:18:40.884Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "zdnet": {
+  "name": "ZDNet",
+  "feedUrl": "https://www.zdnet.com/news/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:40.943Z",
+  "lastSuccess": "2026-11-29T16:18:40.943Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "cnn-technology": {
+  "name": "CNN Technology",
+  "feedUrl": "http://rss.cnn.com/rss/edition_technology.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.054Z",
+  "lastSuccess": "2026-11-29T16:18:41.054Z",
+  "consecutiveFailures": 0,
+  "items": 12,
+  "error": ""
+ },
+ "the-hacker-news": {
+  "name": "The Hacker News",
+  "feedUrl": "https://feeds.feedburner.com/TheHackersNews",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.070Z",
+  "lastSuccess": "2026-11-29T16:18:41.071Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "nbc-news-tech": {
+  "name": "NBC News Tech",
+  "feedUrl": "https://feeds.nbcnews.com/nbcnews/public/tech",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.086Z",
+  "lastSuccess": "2026-11-29T16:18:41.086Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "openai-blog": {
+  "name": "OpenAI Blog",
+  "feedUrl": "https://openai.com/news/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.154Z",
+  "lastSuccess": "2026-11-29T16:18:41.154Z",
+  "consecutiveFailures": 0,
+  "items": 1430,
+  "error": ""
+ },
+ "hugging-face-blog": {
+  "name": "Hugging Face Blog",
+  "feedUrl": "https://huggingface.co/blog/feed.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.217Z",
+  "lastSuccess": "2026-11-29T16:18:41.217Z",
+  "consecutiveFailures": 0,
+  "items": 919,
+  "error": ""
+ },
+ "gsmarena-news": {
+  "name": "GSMArena News",
+  "feedUrl": "https://www.gsmarena.com/rss-news-reviews.php3",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.272Z",
+  "lastSuccess": "2026-11-29T16:18:41.272Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "the-guardian-science": {
+  "name": "The Guardian Science",
+  "feedUrl": "https://www.theguardian.com/science/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.281Z",
+  "lastSuccess": "2026-11-29T16:18:41.281Z",
+  "consecutiveFailures": 0,
+  "items": 28,
+  "error": ""
+ },
+ "bbc-science-environment": {
+  "name": "BBC Science & Environment",
+  "feedUrl": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.284Z",
+  "lastSuccess": "2026-11-29T16:18:41.284Z",
+  "consecutiveFailures": 0,
+  "items": 42,
+  "error": ""
+ },
+ "nasa-news": {
+  "name": "NASA News",
+  "feedUrl": "https://www.nasa.gov/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.313Z",
+  "lastSuccess": "2026-11-29T16:18:41.313Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "npr-science": {
+  "name": "NPR Science",
+  "feedUrl": "https://feeds.npr.org/1007/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.322Z",
+  "lastSuccess": "2026-11-29T16:18:41.322Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "google-ai-blog": {
+  "name": "Google AI Blog",
+  "feedUrl": "https://blog.google/technology/ai/rss/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.323Z",
+  "lastSuccess": "2026-11-29T16:18:41.323Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "space-com": {
+  "name": "Space.com",
+  "feedUrl": "https://www.space.com/feeds/all",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.456Z",
+  "lastSuccess": "2026-11-29T16:18:41.456Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "sciencedaily": {
+  "name": "ScienceDaily",
+  "feedUrl": "https://www.sciencedaily.com/rss/all.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.525Z",
+  "lastSuccess": "2026-11-29T16:18:41.525Z",
+  "consecutiveFailures": 0,
+  "items": 60,
+  "error": ""
+ },
+ "nature": {
+  "name": "Nature",
+  "feedUrl": "https://www.nature.com/nature.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.538Z",
+  "lastSuccess": "2026-11-29T16:18:41.538Z",
+  "consecutiveFailures": 0,
+  "items": 75,
+  "error": ""
+ },
+ "science-news": {
+  "name": "Science News",
+  "feedUrl": "https://www.sciencenews.org/feed",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.581Z",
+  "lastSuccess": "2026-11-29T16:18:41.581Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "phys-org": {
+  "name": "Phys.org",
+  "feedUrl": "https://phys.org/rss-feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.610Z",
+  "lastSuccess": "2026-11-29T16:18:41.610Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "live-science": {
+  "name": "Live Science",
+  "feedUrl": "https://www.livescience.com/feeds/all",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:41.688Z",
+  "lastSuccess": "2026-11-29T16:18:41.688Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "dw-science": {
+  "name": "DW Science",
+  "feedUrl": "https://rss.dw.com/rdf/rss-en-sci",
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:18:41.796Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "bbc-health": {
+  "name": "BBC Health",
+  "feedUrl": "https://feeds.bbci.co.uk/news/health/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:42.245Z",
+  "lastSuccess": "2026-11-29T16:18:42.245Z",
+  "consecutiveFailures": 0,
+  "items": 57,
+  "error": ""
+ },
+ "the-guardian-health": {
+  "name": "The Guardian Health",
+  "feedUrl": "https://www.theguardian.com/society/health/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:42.280Z",
+  "lastSuccess": "2026-11-29T16:18:42.280Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "npr-health": {
+  "name": "NPR Health",
+  "feedUrl": "https://feeds.npr.org/1128/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:42.293Z",
+  "lastSuccess": "2026-11-29T16:18:42.293Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "who-news": {
+  "name": "WHO News",
+  "feedUrl": "https://www.who.int/rss-feeds/news-english.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:42.492Z",
+  "lastSuccess": "2026-11-29T16:18:42.492Z",
+  "consecutiveFailures": 0,
+  "items": 83,
+  "error": ""
+ },
+ "da-afghanistan-bank": {
+  "name": "Da Afghanistan Bank",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:42.500Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "nbc-news-health": {
+  "name": "NBC News Health",
+  "feedUrl": "https://feeds.nbcnews.com/nbcnews/public/health",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:42.503Z",
+  "lastSuccess": "2026-11-29T16:18:42.503Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "cbs-news-health": {
+  "name": "CBS News Health",
+  "feedUrl": "https://www.cbsnews.com/latest/rss/health",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:42.508Z",
+  "lastSuccess": "2026-11-29T16:18:42.508Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "new-scientist": {
+  "name": "New Scientist",
+  "feedUrl": "https://www.newscientist.com/feed/home/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:42.558Z",
+  "lastSuccess": "2026-11-29T16:18:42.558Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "esa": {
+  "name": "ESA",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:45.074Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "bbc-education": {
+  "name": "BBC Education",
+  "feedUrl": "https://feeds.bbci.co.uk/news/education/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:45.203Z",
+  "lastSuccess": "2026-11-29T16:18:45.203Z",
+  "consecutiveFailures": 0,
+  "items": 23,
+  "error": ""
+ },
+ "the-guardian-education": {
+  "name": "The Guardian Education",
+  "feedUrl": "https://www.theguardian.com/education/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:45.209Z",
+  "lastSuccess": "2026-11-29T16:18:45.209Z",
+  "consecutiveFailures": 0,
+  "items": 16,
+  "error": ""
+ },
+ "inside-higher-ed": {
+  "name": "Inside Higher Ed",
+  "feedUrl": "https://www.insidehighered.com/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:45.266Z",
+  "lastSuccess": "2026-11-29T16:18:45.266Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "edsurge": {
+  "name": "EdSurge",
+  "feedUrl": "https://www.edsurge.com/articles_rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:45.370Z",
+  "lastSuccess": "2026-11-29T16:18:45.370Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "unicef": {
+  "name": "UNICEF",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:45.553Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "npr-education": {
+  "name": "NPR Education",
+  "feedUrl": "https://feeds.npr.org/1013/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:45.563Z",
+  "lastSuccess": "2026-11-29T16:18:45.563Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "medical-news-today": {
+  "name": "Medical News Today",
+  "feedUrl": null,
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:45.725Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "cdc-newsroom": {
+  "name": "CDC Newsroom",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:45.738Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "bbc-entertainment-arts": {
+  "name": "BBC Entertainment & Arts",
+  "feedUrl": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:46.198Z",
+  "lastSuccess": "2026-11-29T16:18:46.198Z",
+  "consecutiveFailures": 0,
+  "items": 21,
+  "error": ""
+ },
+ "the-guardian-culture": {
+  "name": "The Guardian Culture",
+  "feedUrl": "https://www.theguardian.com/culture/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:46.229Z",
+  "lastSuccess": "2026-11-29T16:18:46.229Z",
+  "consecutiveFailures": 0,
+  "items": 26,
+  "error": ""
+ },
+ "sky-news-entertainment": {
+  "name": "Sky News Entertainment",
+  "feedUrl": "https://feeds.skynews.com/feeds/rss/entertainment.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:46.426Z",
+  "lastSuccess": "2026-11-29T16:18:46.426Z",
+  "consecutiveFailures": 0,
+  "items": 7,
+  "error": ""
+ },
+ "variety": {
+  "name": "Variety",
+  "feedUrl": "https://variety.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:46.458Z",
+  "lastSuccess": "2026-11-29T16:18:46.458Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "npr-arts": {
+  "name": "NPR Arts",
+  "feedUrl": "https://feeds.npr.org/1008/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:46.565Z",
+  "lastSuccess": "2026-11-29T16:18:46.565Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "deadline": {
+  "name": "Deadline",
+  "feedUrl": "https://deadline.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:46.622Z",
+  "lastSuccess": "2026-11-29T16:18:46.622Z",
+  "consecutiveFailures": 0,
+  "items": 12,
+  "error": ""
+ },
+ "the-hollywood-reporter": {
+  "name": "The Hollywood Reporter",
+  "feedUrl": "https://www.hollywoodreporter.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:46.677Z",
+  "lastSuccess": "2026-11-29T16:18:46.677Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "billboard": {
+  "name": "Billboard",
+  "feedUrl": "https://www.billboard.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:46.764Z",
+  "lastSuccess": "2026-11-29T16:18:46.764Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "e-online": {
+  "name": "E! Online",
+  "feedUrl": "https://www.eonline.com/syndication/feeds/rssfeeds/topstories.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:47.021Z",
+  "lastSuccess": "2026-11-29T16:18:47.021Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "pitchfork-news": {
+  "name": "Pitchfork News",
+  "feedUrl": "https://pitchfork.com/feed/feed-news/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:47.047Z",
+  "lastSuccess": "2026-11-29T16:18:47.047Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "cnn-entertainment": {
+  "name": "CNN Entertainment",
+  "feedUrl": "http://rss.cnn.com/rss/edition_entertainment.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:47.163Z",
+  "lastSuccess": "2026-11-29T16:18:47.163Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "rolling-stone": {
+  "name": "Rolling Stone",
+  "feedUrl": "https://www.rollingstone.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:47.538Z",
+  "lastSuccess": "2026-11-29T16:18:47.538Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "ign": {
+  "name": "IGN",
+  "feedUrl": "https://feeds.ign.com/ign/all",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:47.691Z",
+  "lastSuccess": "2026-11-29T16:18:47.691Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "gamespot-news": {
+  "name": "GameSpot News",
+  "feedUrl": "https://www.gamespot.com/feeds/news/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:47.783Z",
+  "lastSuccess": "2026-11-29T16:18:47.783Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "polygon": {
+  "name": "Polygon",
+  "feedUrl": "https://www.polygon.com/rss/index.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:47.915Z",
+  "lastSuccess": "2026-11-29T16:18:47.915Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "kotaku": {
+  "name": "Kotaku",
+  "feedUrl": "https://kotaku.com/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:48.053Z",
+  "lastSuccess": "2026-11-29T16:18:48.053Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "pc-gamer": {
+  "name": "PC Gamer",
+  "feedUrl": "https://www.pcgamer.com/rss/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:48.167Z",
+  "lastSuccess": "2026-11-29T16:18:48.167Z",
+  "consecutiveFailures": 0,
+  "items": 25,
+  "error": ""
+ },
+ "autoblog": {
+  "name": "Autoblog",
+  "feedUrl": "https://www.autoblog.com/rss.xml",
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:48.230Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "motor1": {
+  "name": "Motor1",
+  "feedUrl": "https://www.motor1.com/rss/articles/all/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:48.365Z",
+  "lastSuccess": "2026-11-29T16:18:48.365Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "car-and-driver": {
+  "name": "Car and Driver",
+  "feedUrl": "https://www.caranddriver.com/rss/all.xml/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:48.521Z",
+  "lastSuccess": "2026-11-29T16:18:48.521Z",
+  "consecutiveFailures": 0,
+  "items": 49,
+  "error": ""
+ },
+ "the-guardian-environment": {
+  "name": "The Guardian Environment",
+  "feedUrl": "https://www.theguardian.com/environment/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:48.534Z",
+  "lastSuccess": "2026-11-29T16:18:48.534Z",
+  "consecutiveFailures": 0,
+  "items": 34,
+  "error": ""
+ },
+ "mongabay": {
+  "name": "Mongabay",
+  "feedUrl": "https://news.mongabay.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:48.610Z",
+  "lastSuccess": "2026-11-29T16:18:48.611Z",
+  "consecutiveFailures": 0,
+  "items": 32,
+  "error": ""
+ },
+ "carbon-brief": {
+  "name": "Carbon Brief",
+  "feedUrl": "https://www.carbonbrief.org/feed",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:48.667Z",
+  "lastSuccess": "2026-11-29T16:18:48.667Z",
+  "consecutiveFailures": 0,
+  "items": 12,
+  "error": ""
+ },
+ "times-higher-education": {
+  "name": "Times Higher Education",
+  "feedUrl": null,
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:48.836Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "the-guardian-travel": {
+  "name": "The Guardian Travel",
+  "feedUrl": "https://www.theguardian.com/travel/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:49.536Z",
+  "lastSuccess": "2026-11-29T16:18:49.536Z",
+  "consecutiveFailures": 0,
+  "items": 35,
+  "error": ""
+ },
+ "bollywood-hungama": {
+  "name": "Bollywood Hungama",
+  "feedUrl": "https://www.bollywoodhungama.com/rss/news.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:50.368Z",
+  "lastSuccess": "2026-11-29T16:18:50.368Z",
+  "consecutiveFailures": 0,
+  "items": 50,
+  "error": ""
+ },
+ "bbc-sport": {
+  "name": "BBC Sport",
+  "feedUrl": "https://feeds.bbci.co.uk/sport/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:50.450Z",
+  "lastSuccess": "2026-11-29T16:18:50.450Z",
+  "consecutiveFailures": 0,
+  "items": 51,
+  "error": ""
+ },
+ "the-guardian-lifestyle": {
+  "name": "The Guardian Lifestyle",
+  "feedUrl": "https://www.theguardian.com/lifeandstyle/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:50.540Z",
+  "lastSuccess": "2026-11-29T16:18:50.540Z",
+  "consecutiveFailures": 0,
+  "items": 54,
+  "error": ""
+ },
+ "espn-top-news": {
+  "name": "ESPN Top News",
+  "feedUrl": "https://www.espn.com/espn/rss/news",
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:18:50.587Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "cbs-sports-headlines": {
+  "name": "CBS Sports Headlines",
+  "feedUrl": "https://www.cbssports.com/rss/headlines/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:50.611Z",
+  "lastSuccess": "2026-11-29T16:18:50.611Z",
+  "consecutiveFailures": 0,
+  "items": 36,
+  "error": ""
+ },
+ "sky-sports-news": {
+  "name": "Sky Sports News",
+  "feedUrl": "https://www.skysports.com/rss/12040",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:50.768Z",
+  "lastSuccess": "2026-11-29T16:18:50.768Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "cnn-sport": {
+  "name": "CNN Sport",
+  "feedUrl": "http://rss.cnn.com/rss/edition_sport.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:50.879Z",
+  "lastSuccess": "2026-11-29T16:18:50.879Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "bbc-tennis": {
+  "name": "BBC Tennis",
+  "feedUrl": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:51.510Z",
+  "lastSuccess": "2026-11-29T16:18:51.510Z",
+  "consecutiveFailures": 0,
+  "items": 53,
+  "error": ""
+ },
+ "the-guardian-sport": {
+  "name": "The Guardian Sport",
+  "feedUrl": "https://www.theguardian.com/sport/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:51.534Z",
+  "lastSuccess": "2026-11-29T16:18:51.534Z",
+  "consecutiveFailures": 0,
+  "items": 26,
+  "error": ""
+ },
+ "unesco": {
+  "name": "UNESCO",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:51.953Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "bbc-boxing": {
+  "name": "BBC Boxing",
+  "feedUrl": "https://feeds.bbci.co.uk/sport/boxing/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:52.520Z",
+  "lastSuccess": "2026-11-29T16:18:52.520Z",
+  "consecutiveFailures": 0,
+  "items": 42,
+  "error": ""
+ },
+ "guardian-tennis": {
+  "name": "Guardian Tennis",
+  "feedUrl": "https://www.theguardian.com/sport/tennis/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:52.764Z",
+  "lastSuccess": "2026-11-29T16:18:52.764Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "noaa-national-weather-service": {
+  "name": "NOAA National Weather Service",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:52.845Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "espn-nba": {
+  "name": "ESPN NBA",
+  "feedUrl": "https://www.espn.com/espn/rss/nba/news",
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:18:52.849Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "guardian-boxing": {
+  "name": "Guardian Boxing",
+  "feedUrl": "https://www.theguardian.com/sport/boxing/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:53.576Z",
+  "lastSuccess": "2026-11-29T16:18:53.576Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "bbc-olympics": {
+  "name": "BBC Olympics",
+  "feedUrl": "https://feeds.bbci.co.uk/sport/olympics/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:53.734Z",
+  "lastSuccess": "2026-11-29T16:18:53.734Z",
+  "consecutiveFailures": 0,
+  "items": 43,
+  "error": ""
+ },
+ "espn-tennis": {
+  "name": "ESPN Tennis",
+  "feedUrl": "https://www.espn.com/espn/rss/tennis/news",
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:18:53.849Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "dawn-sport": {
+  "name": "Dawn Sport",
+  "feedUrl": "https://www.dawn.com/feeds/sport",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:53.891Z",
+  "lastSuccess": "2026-11-29T16:18:53.891Z",
+  "consecutiveFailures": 0,
+  "items": 30,
+  "error": ""
+ },
+ "express-tribune-sports": {
+  "name": "Express Tribune Sports",
+  "feedUrl": "https://tribune.com.pk/feed/sports",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:53.944Z",
+  "lastSuccess": "2026-11-29T16:18:53.944Z",
+  "consecutiveFailures": 0,
+  "items": 46,
+  "error": ""
+ },
+ "guardian-nba": {
+  "name": "Guardian NBA",
+  "feedUrl": "https://www.theguardian.com/sport/nba/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:54.792Z",
+  "lastSuccess": "2026-11-29T16:18:54.792Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "espn-boxing": {
+  "name": "ESPN Boxing",
+  "feedUrl": "https://www.espn.com/espn/rss/boxing/news",
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:18:54.850Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "bbc-cricket": {
+  "name": "BBC Cricket",
+  "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:54.916Z",
+  "lastSuccess": "2026-11-29T16:18:54.916Z",
+  "consecutiveFailures": 0,
+  "items": 29,
+  "error": ""
+ },
+ "espncricinfo-news": {
+  "name": "ESPNcricinfo News",
+  "feedUrl": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:55.392Z",
+  "lastSuccess": "2026-11-29T16:18:55.392Z",
+  "consecutiveFailures": 0,
+  "items": 100,
+  "error": ""
+ },
+ "the-guardian-cricket": {
+  "name": "The Guardian Cricket",
+  "feedUrl": "https://www.theguardian.com/sport/cricket/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:18:55.531Z",
+  "lastSuccess": "2026-11-29T16:18:55.531Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "abc-sport": {
+  "name": "ABC Sport",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:57.328Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "icc-cricket": {
+  "name": "ICC Cricket",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:18:58.835Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "cricbuzz": {
+  "name": "Cricbuzz",
+  "feedUrl": null,
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:18:59.881Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "pakistan-cricket-board": {
+  "name": "Pakistan Cricket Board",
+  "feedUrl": null,
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:19:01.867Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "afghanistan-cricket-board": {
+  "name": "Afghanistan Cricket Board",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:02.468Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "bcci": {
+  "name": "BCCI",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:03.160Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "cbc-top-stories": {
+  "name": "CBC Top Stories",
+  "feedUrl": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:03.422Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "The operation was aborted due to timeout"
+ },
+ "sportstar-cricket": {
+  "name": "Sportstar Cricket",
+  "feedUrl": "https://sportstar.thehindu.com/cricket/feeder/default.rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:03.490Z",
+  "lastSuccess": "2026-11-29T16:19:03.490Z",
+  "consecutiveFailures": 0,
+  "items": 12,
+  "error": ""
+ },
+ "times-of-india-cricket": {
+  "name": "Times of India Cricket",
+  "feedUrl": "https://timesofindia.indiatimes.com/rssfeeds/54829575.cms",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:03.661Z",
+  "lastSuccess": "2026-11-29T16:19:03.661Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "wisden": {
+  "name": "Wisden",
+  "feedUrl": "https://wisden.com/feed",
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:03.672Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 520"
+ },
+ "cricket-australia": {
+  "name": "Cricket Australia",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:05.501Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "ndtv-sports-cricket": {
+  "name": "NDTV Sports Cricket",
+  "feedUrl": null,
+  "status": "blocked",
+  "lastChecked": "2026-11-29T16:19:06.680Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 403"
+ },
+ "ecb": {
+  "name": "ECB",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:06.922Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "geo-super": {
+  "name": "Geo Super",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:06.925Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 415"
+ },
+ "psl": {
+  "name": "PSL",
+  "feedUrl": "https://psl-t20.com/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:08.041Z",
+  "lastSuccess": "2026-11-29T16:19:08.041Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "ipl": {
+  "name": "IPL",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:10.202Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "bbc-football": {
+  "name": "BBC Football",
+  "feedUrl": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:10.502Z",
+  "lastSuccess": "2026-11-29T16:19:10.502Z",
+  "consecutiveFailures": 0,
+  "items": 65,
+  "error": ""
+ },
+ "sri-lanka-cricket": {
+  "name": "Sri Lanka Cricket",
+  "feedUrl": "https://srilankacricket.lk/feed/",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:10.509Z",
+  "lastSuccess": "2026-11-29T16:19:10.509Z",
+  "consecutiveFailures": 0,
+  "items": 10,
+  "error": ""
+ },
+ "espn-soccer": {
+  "name": "ESPN Soccer",
+  "feedUrl": "https://www.espn.com/espn/rss/soccer/news",
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:19:10.525Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "the-guardian-football": {
+  "name": "The Guardian Football",
+  "feedUrl": "https://www.theguardian.com/football/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:10.540Z",
+  "lastSuccess": "2026-11-29T16:19:10.540Z",
+  "consecutiveFailures": 0,
+  "items": 59,
+  "error": ""
+ },
+ "bbl": {
+  "name": "BBL",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:11.053Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "guardian-champions-league": {
+  "name": "Guardian Champions League",
+  "feedUrl": "https://www.theguardian.com/football/championsleague/rss",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:11.509Z",
+  "lastSuccess": "2026-11-29T16:19:11.509Z",
+  "consecutiveFailures": 0,
+  "items": 20,
+  "error": ""
+ },
+ "bangladesh-cricket-board": {
+  "name": "Bangladesh Cricket Board",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:12.056Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "bbc-premier-league": {
+  "name": "BBC Premier League",
+  "feedUrl": "https://feeds.bbci.co.uk/sport/football/premier-league/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:12.179Z",
+  "lastSuccess": "2026-11-29T16:19:12.179Z",
+  "consecutiveFailures": 0,
+  "items": 29,
+  "error": ""
+ },
+ "bbc-champions-league": {
+  "name": "BBC Champions League",
+  "feedUrl": "https://feeds.bbci.co.uk/sport/football/champions-league/rss.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:13.202Z",
+  "lastSuccess": "2026-11-29T16:19:13.202Z",
+  "consecutiveFailures": 0,
+  "items": 14,
+  "error": ""
+ },
+ "uefa": {
+  "name": "UEFA",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:13.755Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "fifa": {
+  "name": "FIFA",
+  "feedUrl": null,
+  "status": "invalid",
+  "lastChecked": "2026-11-29T16:19:14.215Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "not a feed"
+ },
+ "afghanistan-football-federation": {
+  "name": "Afghanistan Football Federation",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:14.761Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "marca-english": {
+  "name": "Marca English",
+  "feedUrl": "https://www.marca.com/en/rss/googlenews/portada.xml",
+  "status": "working",
+  "lastChecked": "2026-11-29T16:19:14.848Z",
+  "lastSuccess": "2026-11-29T16:19:14.848Z",
+  "consecutiveFailures": 0,
+  "items": 36,
+  "error": ""
+ },
+ "afc": {
+  "name": "AFC",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:18.520Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "HTTP 404"
+ },
+ "the-washington-post-paywall": {
+  "name": "The Washington Post (paywall)",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:35.232Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "The operation was aborted due to timeout"
+ },
+ "olympics-com": {
+  "name": "Olympics.com",
+  "feedUrl": null,
+  "status": "broken",
+  "lastChecked": "2026-11-29T16:19:58.240Z",
+  "lastSuccess": null,
+  "consecutiveFailures": 1,
+  "items": 0,
+  "error": "The operation was aborted due to timeout"
+ }
+}
