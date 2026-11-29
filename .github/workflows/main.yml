@@ -1,0 +1,56 @@
+name: Afghan Pulse
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: What to do
+        type: choice
+        options: [setup, fetch-news]
+        default: setup
+  schedule:
+    - cron: '17 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: afghan-pulse
+  cancel-in-progress: false
+jobs:
+  setup:
+    if: github.event_name == 'workflow_dispatch' && inputs.action == 'setup'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack
+        run: |
+          unzip -o afghan-pulse-news-server.zip
+          rm -f afghan-pulse-news-server.zip
+      - name: Save
+        run: |
+          git config user.name "afghan-pulse-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Add Afghan Pulse news server" || echo "nothing to commit"
+          git push
+  fetch:
+    if: github.event_name == 'schedule' || inputs.action == 'fetch-news'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch, dedupe, translate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          test -f backend/fetch_news.mjs || { echo "Run this workflow with action = setup first."; exit 1; }
+          node backend/fetch_news.mjs
+      - name: Save results
+        run: |
+          git config user.name "afghan-pulse-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Update news"
+          git pull --rebase || true
+          git push
